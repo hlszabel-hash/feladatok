@@ -1,5 +1,5 @@
 // Feladatok – service worker: az app héja offline is betölt, az adatok mindig élőben jönnek.
-const CACHE = 'feladatok-v1';
+const CACHE = 'feladatok-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {

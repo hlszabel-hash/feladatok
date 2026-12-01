@@ -193,7 +193,7 @@
       if (parts.length >= 2) { items = parts; title = ci > 0 ? head.trim() : src.trim(); }
     }
     title = title.replace(/\.$/, '');
-    return { title: title.slice(0, 300), items: items.slice(0, 40).map(function (i) { return i.charAt(0).toUpperCase() + i.slice(1); }) };
+    return { title: title.slice(0, 300), items: items.slice(0, 40).map(function (i) { i = i.replace(/^(a|az)\s+/i, ''); return i.charAt(0).toUpperCase() + i.slice(1); }) };
   }
 
   /* ---------- adatok ---------- */
